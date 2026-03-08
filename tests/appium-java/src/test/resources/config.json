@@ -1,0 +1,41 @@
+{
+  "_comment": "Activity Ranking – Appium test configuration. Edit this file to change devices/paths without recompiling. System properties always override these values (e.g. -DplatformName=ios).",
+
+  "platformName": "android",
+
+  "appiumServer": "http://127.0.0.1:4723",
+
+  "timeouts": {
+    "implicitWaitSeconds": 5,
+    "newCommandTimeoutSeconds": 120,
+    "explicitShortSeconds": 2,
+    "explicitMediumSeconds": 5,
+    "explicitLongSeconds": 30
+  },
+
+  "android": {
+    "deviceName": "emulator-5554",
+    "platformVersion": "14",
+    "appPath": "/path/to/ActivityRanking.apk",
+    "automationName": "UiAutomator2",
+    "appPackage": "com.activityranking.app",
+    "appActivity": "com.activityranking.app.MainActivity",
+    "noReset": false,
+    "fullReset": false,
+    "skipUnlock": true,
+    "unicodeKeyboard": true,
+    "resetKeyboard": true
+  },
+
+  "ios": {
+    "deviceName": "iPhone 15 Pro",
+    "platformVersion": "17.4",
+    "appPath": "/path/to/ActivityRanking.app",
+    "automationName": "XCUITest",
+    "bundleId": "com.activityranking.app",
+    "noReset": false,
+    "autoAcceptAlerts": true,
+    "useNewWDA": false,
+    "wdaStartupRetries": 3
+  }
+}

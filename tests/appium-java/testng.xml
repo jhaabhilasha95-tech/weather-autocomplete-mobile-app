@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<!--
+    testng.xml – TestNG suite configuration for Activity Ranking Appium tests.
+
+    Switch parallel execution on/off here without changing Java code:
+      parallel="none"     → sequential (single device)
+      parallel="methods"  → each scenario runs in its own thread
+      thread-count="N"    → number of concurrent devices/emulators
+
+    Tags are passed at runtime via:
+      -Dcucumber.filter.tags="@TC-01"
+      -Dcucumber.filter.tags="@android and @autocomplete"
+-->
+
+<suite name="Activity Ranking – Appium TestNG Suite"
+       parallel="none"
+       thread-count="1"
+       verbose="2">
+
+    <!-- ── Full regression run ────────────────────────────────── -->
+    <test name="All Scenarios">
+        <classes>
+            <class name="com.activityranking.framework.runners.TestRunner"/>
+        </classes>
+    </test>
+
+</suite>
